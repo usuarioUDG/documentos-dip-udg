@@ -5,45 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Documento</title>
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        
         body {
-            background: #d4d4d4; /* Gris como fondo de escritorio */
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            padding: 20px;
-        }
-        
-        .hoja {
             background: white;
-            width: 100%;
-            max-width: 900px; /* Tamaño tipo oficio/carta */
-            padding: 100px; /* ← MÁRGENES AMPLIOS: 100px en todos los lados */
-            box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+            margin: 0;
+            padding: 30px;
             display: flex;
             justify-content: center;
-            align-items: center;
+            align-items: flex-start;
+            min-height: 100vh;
         }
-        
-        .hoja img {
+        img {
             max-width: 100%;
             height: auto;
-            display: block;
-        }
-        
-        /* En celular los márgenes se reducen un poco pero siguen siendo amplios */
-        @media (max-width: 600px) {
-            .hoja {
-                padding: 40px;
-            }
         }
     </style>
 </head>
 <body>
-    <div class="hoja">
-        <img src="imagen.jpeg" alt="Documento">
-    </div>
+    <img src="imagen.jpeg?v=5" alt="Documento">
 </body>
 </html>
