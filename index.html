@@ -3,35 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Imagen</title>
+    <title>Documento</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
+        
         body {
+            background: #d4d4d4; /* Gris como fondo de escritorio */
             display: flex;
             justify-content: center;
             align-items: center;
             min-height: 100vh;
-            background: #1a1a2e;
-            font-family: 'Segoe UI', Arial, sans-serif;
+            padding: 20px;
         }
-        .card {
+        
+        .hoja {
             background: white;
-            padding: 30px;
-            border-radius: 16px;
-            text-align: center;
-            max-width: 90%;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            width: 100%;
+            max-width: 900px; /* Tamaño tipo oficio/carta */
+            padding: 100px; /* ← MÁRGENES AMPLIOS: 100px en todos los lados */
+            box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
         }
-        img {
+        
+        .hoja img {
             max-width: 100%;
             height: auto;
-            border-radius: 12px;
+            display: block;
+        }
+        
+        /* En celular los márgenes se reducen un poco pero siguen siendo amplios */
+        @media (max-width: 600px) {
+            .hoja {
+                padding: 40px;
+            }
         }
     </style>
 </head>
 <body>
-    <div class="card">
-        <img src="imagen.jpeg" alt="Imagen">
+    <div class="hoja">
+        <img src="imagen.jpeg" alt="Documento">
     </div>
 </body>
 </html>
