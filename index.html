@@ -3,30 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prueba de imagen</title>
-
+    <title>Mi Imagen</title>
     <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
-            font-family: Arial, sans-serif;
-            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #1a1a2e;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
             text-align: center;
-            margin: 0;
-            padding: 40px;
-        }
-
-        img {
             max-width: 90%;
-            height: auto;
-            border: 3px solid #333;
-            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
         }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+        h1 { color: #333; font-size: 1.5rem; }
     </style>
 </head>
 <body>
-
-    <h1>Mi primera página web</h1>
-
-    <img src="imagen.jpg" alt="Imagen de prueba">
-
+    <div class="card">
+        <img src="imagen.jpeg" alt="Imagen">
+        <h1>Tu título aquí</h1>
+    </div>
 </body>
 </html>
